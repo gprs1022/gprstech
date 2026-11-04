@@ -172,7 +172,7 @@ export const PRODUCTS: Product[] = [
       },
     ],
     supportEmail: 'gprspradeep@gmail.com',
-    relatedProducts: ['block-puzzle', 'road-rush'],
+    relatedProducts: ['kagazgo', 'block-puzzle', 'road-rush'],
     publishedAt: '2026-09-11',
     isPublished: true,
   },
@@ -263,7 +263,7 @@ export const PRODUCTS: Product[] = [
       },
     ],
     supportEmail: 'gprspradeep@gmail.com',
-    relatedProducts: ['balloon-kingdom', 'road-rush'],
+    relatedProducts: ['kagazgo', 'balloon-kingdom', 'road-rush'],
     publishedAt: '2026-09-25',
     isPublished: true,
   },
@@ -355,8 +355,105 @@ export const PRODUCTS: Product[] = [
       },
     ],
     supportEmail: 'gprspradeep@gmail.com',
-    relatedProducts: ['balloon-kingdom', 'block-puzzle'],
+    relatedProducts: ['kagazgo', 'balloon-kingdom', 'block-puzzle'],
     publishedAt: '2026-09-25',
+    isPublished: true,
+  },
+
+  // ══════════════════════════════════════════════════════════════════════════
+  // 4. KAGAZGO: PDF SCANNER & DOCUMENT MANAGER ✅ (Live / Compliant)
+  // ══════════════════════════════════════════════════════════════════════════
+  {
+    id: 'kagazgo',
+    name: 'KagazGo: PDF Scanner & Tools',
+    packageName: 'com.gprstech.kagazgo',
+    tagline: 'Scan. Save. Share. — Smart On-Device PDF Scanner & Tools',
+    shortDescription:
+      'Fast, 100% on-device document scanner & PDF utility app. Auto-edge detection, ID Card mode, KYC watermarking, and Exact-KB PDF compression.',
+    description:
+      'KagazGo is a fast, lightweight, and 100% on-device document scanner and PDF utility manager developed by GPRS Tech. Turn your smartphone into a secure pocket scanner: digitize documents with Google ML Kit auto-edge detection, capture two-sided ID cards (Aadhaar & PAN) onto a single page, stamp anti-fraud KYC watermarks, compress PDFs to exact KB thresholds for official recruitment portals, and merge files without ever transmitting your sensitive records to external cloud servers.',
+    category: 'utility',
+    status: 'live',
+    platforms: ['android'],
+    icon: '/products/kagazgo/icon.png',
+    screenshots: [
+      '/products/kagazgo/screenshot-1.png',
+      '/products/kagazgo/screenshot-2.png',
+      '/products/kagazgo/screenshot-3.png',
+    ],
+    featureGraphic: '/products/kagazgo/feature-graphic.png',
+    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.gprstech.kagazgo',
+    version: '1.0.0',
+    lastUpdated: '2026-11-04',
+    features: [
+      '📄 High-Resolution Auto-Edge Scanner — Real-time camera detection, perspective rectification, and smart document contrast filters',
+      '🪪 ID Card Mode — Scan front & back of Aadhaar, PAN, or driving licenses directly into 1 single organized document',
+      '📉 Exact-KB PDF Compress — Compress PDF files to precise thresholds (<100 KB, <200 KB) for government and exam portals',
+      '🛡️ KYC Anti-Fraud Watermark — Stamp customizable verification watermarks across your documents to prevent fraud & misuse',
+      '📑 Merge PDFs & Multi-Page Scan — Combine multiple scanned documents or pages into high-clarity PDF files with reordering',
+      '🖼️ Gallery to PDF — Convert existing receipts, bills, notes, and photos from your device gallery into professional PDFs',
+      '🔒 100% On-Device Privacy — Sandboxed local storage; no cloud uploads, no account registration or phone number required',
+      '⚡ Google ML Kit Powered — Lightning-fast computer vision running entirely on-device with zero server latency',
+    ],
+    privacyPolicy: {
+      effectiveDate: '2026-11-04',
+      dataCollected: [], // 100% On-Device - Zero data collection
+      thirdParties: [
+        {
+          name: 'Google Mobile Ads (AdMob)',
+          purpose: 'Banner and interstitial advertisement delivery to maintain free access for all users',
+          privacyUrl: 'https://policies.google.com/technologies/ads',
+        },
+        {
+          name: 'Google ML Kit',
+          purpose: 'On-device machine learning inference for document boundary detection and auto-cropping (runs 100% locally)',
+          privacyUrl: 'https://policies.google.com/privacy',
+        },
+      ],
+      retentionPolicy:
+        'All scanned documents, images, and created PDFs are stored strictly within the app private sandboxed storage on your device. We do not transmit, copy, or upload your documents to any cloud server.',
+      deletionInstructions:
+        'You can delete any document directly from within KagazGo. To remove all data and cache completely, navigate to Android Settings > Apps > KagazGo > Storage > Clear Storage / Clear Data.',
+      contactEmail: 'contact@gprstech.com',
+      lastReviewed: '2026-11-04',
+      coppaCompliant: false,
+      gdprCompliant: true,
+    },
+    faq: [
+      {
+        question: 'Are my scanned documents or photos uploaded to any server?',
+        answer:
+          'No! KagazGo is built on a 100% on-device architecture. Everything you scan, edit, crop, and convert to PDF is processed and stored locally on your device. Nothing leaves your phone.',
+      },
+      {
+        question: 'How does Exact-KB Compress work?',
+        answer:
+          'Exact-KB Compress optimizes images and internal PDF streams to meet file size limits (like <100 KB or <200 KB) required by government recruitment portals, university applications, and visa submission forms without sacrificing readability.',
+      },
+      {
+        question: 'What is ID Card Mode?',
+        answer:
+          'ID Card Mode lets you scan both the front and back sides of identity cards (Aadhaar, PAN Card, Voter ID, Driver License) and automatically aligns them side-by-side on a single A4 page ready for printing or submission.',
+      },
+      {
+        question: 'Why does KagazGo request Camera and Storage permissions?',
+        answer:
+          'The Camera permission is strictly required to take photographs of physical documents for edge detection. Storage/Media permission is needed to import existing photos from your gallery and save created PDFs to your phone.',
+      },
+      {
+        question: 'Does KagazGo work without an internet connection?',
+        answer:
+          'Yes. All document scanning, filtering, watermarking, compressing, and PDF conversion tools work completely offline in Airplane Mode without any active network connection.',
+      },
+      {
+        question: 'How can I reach support for KagazGo?',
+        answer:
+          'You can contact the GPRS Tech support team anytime at contact@gprstech.com or gprspradeep@gmail.com for inquiries or assistance.',
+      },
+    ],
+    supportEmail: 'contact@gprstech.com',
+    relatedProducts: ['balloon-kingdom', 'block-puzzle', 'road-rush'],
+    publishedAt: '2026-11-04',
     isPublished: true,
   },
 ];

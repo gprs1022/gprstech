@@ -126,18 +126,17 @@ export const ProductDetail: React.FC = () => {
                   href={product.playStoreUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`${styles.storeBtn} ${styles.storeBtnPlay}`}
-                  aria-label={`Download ${product.name} on Google Play`}
+                  className={styles.playStoreBadgeLink}
+                  aria-label={`Get it on Google Play - ${product.name}`}
                 >
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M3.18 23.76c.31.17.67.19 1.01.07L15.67 12 4.19.17C3.85.05 3.49.07 3.18.24 2.56.57 2.25 1.3 2.25 2.25v19.5c0 .95.31 1.68.93 2.01z"/>
-                    <path d="M19.59 10.15l-2.87-1.65L13.5 12l3.22 3.5 2.87-1.65c.83-.48.83-3.22 0-3.7z"/>
-                    <path d="M4.19 23.83L13.5 12 4.19.17 4.14.13 14.72 10.5 4.14 21.87z"/>
-                  </svg>
-                  <span className={styles.storeBtnText}>
-                    <small>Get it on</small>
-                    Google Play
-                  </span>
+                  <img
+                    src="/google-play-badge.svg"
+                    alt="Get it on Google Play"
+                    className={styles.playStoreBadgeImg}
+                    onError={(e) => {
+                      (e.currentTarget as HTMLImageElement).src = '/google-play-badge.png';
+                    }}
+                  />
                 </a>
               )}
               {product.appStoreUrl && (
@@ -362,11 +361,17 @@ export const ProductDetail: React.FC = () => {
                     href={product.playStoreUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className={styles.quickLink}
+                    className={styles.sidebarPlayBadgeLink}
+                    aria-label={`Get it on Google Play - ${product.name}`}
                   >
-                    <Smartphone size={15} />
-                    <span>Google Play Store</span>
-                    <ExternalLink size={12} className={styles.quickLinkArrow} />
+                    <img
+                      src="/google-play-badge.svg"
+                      alt="Get it on Google Play"
+                      className={styles.sidebarPlayBadgeImg}
+                      onError={(e) => {
+                        (e.currentTarget as HTMLImageElement).src = '/google-play-badge.png';
+                      }}
+                    />
                   </a>
                 )}
               </div>
