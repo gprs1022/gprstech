@@ -22,7 +22,7 @@ export const JobDetailPage: React.FC = () => {
   if (!job) {
     return (
       <div className="container" style={{ padding: '6rem 0', textAlign: 'center' }}>
-        <SEO title="Role Not Found — GPRS Tech Careers" description="The requested career role is not currently active." />
+        <SEO title="Role Not Found — Veyomint Careers" description="The requested career role is not currently active." />
         <div style={{ maxWidth: '600px', margin: '0 auto' }}>
           <Briefcase size={48} style={{ color: 'var(--color-tech-cyan)', marginBottom: '1.5rem' }} />
           <h1 style={{ fontSize: '2rem', marginBottom: '1rem' }}>Position Not Active</h1>
@@ -45,7 +45,7 @@ export const JobDetailPage: React.FC = () => {
 
   return (
     <div style={{ paddingBottom: '6rem' }}>
-      <SEO title={`${job.title} — GPRS Tech Careers`} description={job.overview} />
+      <SEO title={`${job.title} — Veyomint Careers`} description={job.overview} />
       <div className="container">
         <Breadcrumbs items={[{ label: 'Careers', path: '/careers' }, { label: job.title }]} />
 

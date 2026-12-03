@@ -13,7 +13,7 @@ export const WebsitePortfolioPage: React.FC = () => {
     <div className={styles.page}>
       <SEO
         title="Website Portfolio | React & Modern Web Applications"
-        description="Inspect web applications, modern responsive platforms, and administrative dashboards engineered by GPRS Tech with React, TypeScript, and Vite."
+        description="Inspect web applications, modern responsive platforms, and administrative dashboards engineered by Veyomint with React, TypeScript, and Vite."
       />
 
       <div className="container">

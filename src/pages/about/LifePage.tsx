@@ -20,8 +20,8 @@ export const LifePage: React.FC = () => {
   return (
     <div className={styles.page}>
       <SEO
-        title="Studio Life & Culture — GPRS Tech Studio"
-        description="Take an inside look at GPRS Tech studio life, creative 3D animation pipelines, character turnarounds, and engineering workstations."
+        title="Studio Life & Culture — Veyomint Studio"
+        description="Take an inside look at Veyomint studio life, creative 3D animation pipelines, character turnarounds, and engineering workstations."
       />
 
       <div className="container">

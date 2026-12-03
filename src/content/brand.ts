@@ -1,10 +1,9 @@
 import brandLogo from '../assets/brand/logo.png';
-import brandBanner from '../assets/brand/banner.png';
 
 export const BRAND = {
   logo: brandLogo,
-  banner: brandBanner,
-  name: 'GPRS Tech',
+  banner: '/banner.png',
+  name: 'Veyomint',
   positioning: 'Technology & Creative Studio',
   founder: {
     name: 'Pradeep Singh',
@@ -18,7 +17,7 @@ export const BRAND = {
   supportingLine: 'From Idea to Impact',
   story: 'Idea → Product → Story → Growth',
   description:
-    'GPRS Tech helps ambitious businesses, startups, and creators design and develop digital products and communicate their unique value through design, animation, video, and interactive content.',
+    'Veyomint helps ambitious businesses, startups, and creators design and develop digital products and communicate their unique value through design, animation, video, and interactive content.',
   socials: {
     linkedin: 'https://www.linkedin.com/company/gprstech',
     x: 'https://x.com/gprstech',

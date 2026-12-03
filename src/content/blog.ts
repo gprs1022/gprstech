@@ -1,5 +1,4 @@
 import type { BlogPost } from '../types';
-import bannerImg from '../assets/brand/banner.png';
 import image1 from '../assets/thumbnails/image1.png';
 import image2 from '../assets/thumbnails/image2.png';
 import image3 from '../assets/thumbnails/image3.png';
@@ -19,7 +18,7 @@ export const BLOG_POSTS: BlogPost[] = [
     type: 'article',
     typeLabel: 'Article',
     tags: ['Strategy', 'UI/UX', 'Storytelling', 'Startup Growth'],
-    coverImage: bannerImg,
+    coverImage: '/banner.png',
     tableOfContents: [
       { id: 'invisible-software', title: 'The Problem with Invisible Software' },
       { id: 'dual-studio-philosophy', title: 'The Dual-Studio Philosophy' },
@@ -28,7 +27,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     content: [
       'In today’s crowded digital landscape, hundreds of mobile apps and SaaS web products launch every single day. Most fail not due to algorithmic bugs or backend crashes, but because they fail to communicate their concrete value to the humans they were built to serve.',
-      'At GPRS Tech, we founded our studio around a foundational principle: Technology and Creativity are not separate silos — they are two halves of the same product journey.',
+      'At Veyomint, we founded our studio around a foundational principle: Technology and Creativity are not separate silos — they are two halves of the same product journey.',
       'When mobile engineers and motion animators work side-by-side, magic happens in the details. Onboarding funnels become effortless narratives. The product demo video explains a complex IoT telemetry architecture in 45 seconds flat. The visual brand identity communicates the engineering precision humming beneath the interface.',
       'From Idea to Impact requires code that runs flawlessly and storytelling that moves people. In this article, we look at how combining cross-platform engineering with cinematic motion design sets breakout products apart.'
     ],
@@ -199,7 +198,7 @@ export const BLOG_POSTS: BlogPost[] = [
     type: 'article',
     typeLabel: 'Article',
     tags: ['3D Animation', 'Motion Graphics', 'Video Retention', 'YouTube'],
-    coverImage: bannerImg,
+    coverImage: '/banner.png',
     tableOfContents: [
       { id: 'retention-problem', title: 'The 15-Second Screencast Drop-Off' },
       { id: 'motion-choreography', title: 'Visual Hooks & Motion Choreography' },
@@ -209,7 +208,7 @@ export const BLOG_POSTS: BlogPost[] = [
     content: [
       'Screen recordings with monotone voiceovers are where SaaS conversion funnels go to die. Modern audiences are conditioned by high-tempo cinematic video and dynamic gaming teasers.',
       'By bringing 3D perspective depth, dynamic camera pans, rhythmic sound cues, and kinetic typography into product demos, you elevate software features into visceral experiences.',
-      'In our animation work at ToonAcharya and GPRS Tech, we analyze audience retention graphs down to the second. By introducing visual hooks and audio pattern interrupts every 4 to 6 seconds, average view durations can double.',
+      'In our animation work at ToonAcharya and Veyomint, we analyze audience retention graphs down to the second. By introducing visual hooks and audio pattern interrupts every 4 to 6 seconds, average view durations can double.',
       'Learn how to choreograph UI animation that explains value without boring your prospective customers.'
     ],
     relatedServices: [

@@ -31,8 +31,8 @@ export const DocsListPage: React.FC = () => {
   return (
     <div style={{ paddingBottom: '6rem' }}>
       <SEO
-        title="Developer & Production Documentation — GPRS Tech"
-        description="Reference architectures, offline SQLite patterns, Blender-to-AE render pipelines, and TypeScript standards from GPRS Tech."
+        title="Developer & Production Documentation — Veyomint"
+        description="Reference architectures, offline SQLite patterns, Blender-to-AE render pipelines, and TypeScript standards from Veyomint."
       />
 
       <div className="container">

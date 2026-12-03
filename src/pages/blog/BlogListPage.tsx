@@ -20,7 +20,7 @@ export const BlogListPage: React.FC = () => {
 
   let currentCategory: BlogCategory | 'all' = 'all';
   let pageTitle = 'All Blogs & Insights';
-  let pageDescription = 'Engineering deep dives, tutorials, 3D animation breakdowns, and product strategy from GPRS Tech.';
+  let pageDescription = 'Engineering deep dives, tutorials, 3D animation breakdowns, and product strategy from Veyomint.';
 
   if (pathname.includes('/articles')) {
     currentCategory = 'article';
@@ -55,7 +55,7 @@ export const BlogListPage: React.FC = () => {
 
   return (
     <div style={{ paddingBottom: '6rem' }}>
-      <SEO title={`${pageTitle} — GPRS Tech Studio`} description={pageDescription} />
+      <SEO title={`${pageTitle} — Veyomint Studio`} description={pageDescription} />
 
       <div className="container">
         <Breadcrumbs

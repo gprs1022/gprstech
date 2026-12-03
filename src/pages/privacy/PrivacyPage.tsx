@@ -8,8 +8,8 @@ export const PrivacyPage: React.FC = () => {
   return (
     <div style={{ paddingBottom: '6rem' }}>
       <SEO
-        title="Privacy Policy | GPRS Tech"
-        description="GPRS Tech transparent privacy policy: How project inquiries are handled with strict confidentiality and zero unnecessary data tracking."
+        title="Privacy Policy | Veyomint"
+        description="Veyomint transparent privacy policy: How project inquiries are handled with strict confidentiality and zero unnecessary data tracking."
       />
 
       <div className="container">
@@ -21,7 +21,7 @@ export const PrivacyPage: React.FC = () => {
             Privacy Policy & Confidentiality
           </h1>
           <p style={{ color: 'var(--text-secondary)', fontSize: '1.05rem', lineHeight: '1.6', marginBottom: '3rem' }}>
-            Last updated: February 2026. This policy transparently outlines how GPRS Tech collects, protects, and handles information submitted through our website.
+            Last updated: February 2026. This policy transparently outlines how Veyomint collects, protects, and handles information submitted through our website.
           </p>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: '2.5rem' }}>

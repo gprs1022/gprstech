@@ -56,7 +56,7 @@ export const CreativeStudioPage: React.FC = () => {
     <div className={styles.page}>
       <SEO
         title="Creative Studio | 2D/3D Animation, Motion Graphics & Video Production"
-        description="GPRS Tech Creative Studio produces captivating 2D/3D animation, kinetic motion graphics, explainer videos, and retention-engineered YouTube and ad edits."
+        description="Veyomint Creative Studio produces captivating 2D/3D animation, kinetic motion graphics, explainer videos, and retention-engineered YouTube and ad edits."
       />
 
       <div className="container">

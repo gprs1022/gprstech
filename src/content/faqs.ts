@@ -3,15 +3,15 @@ import type { FAQ } from '../types';
 export const FAQS: FAQ[] = [
   {
     category: 'general',
-    question: 'What is GPRS Tech and what services do you provide?',
+    question: 'What is Veyomint and what services do you provide?',
     answer:
-      'GPRS Tech is a Technology & Creative Studio founded by Pradeep Singh. We operate two integrated divisions: Technology Studio (mobile app engineering, modern responsive websites, custom software, UI/UX design) and Creative Studio (2D/3D animation, motion graphics, video editing, explainer demos, and branding).'
+      'Veyomint is a Technology & Creative Studio founded by Pradeep Singh. We operate two integrated divisions: Technology Studio (mobile app engineering, modern responsive websites, custom software, UI/UX design) and Creative Studio (2D/3D animation, motion graphics, video editing, explainer demos, and branding).'
   },
   {
     category: 'general',
-    question: 'Can I hire GPRS Tech for both software development and creative video production?',
+    question: 'Can I hire Veyomint for both software development and creative video production?',
     answer:
-      'Yes! That is our primary superpower. Rather than coordinating between a disconnected software contractor and a separate video agency, GPRS Tech can design and code your application while simultaneously producing its animated product demo, landing page, and social promo assets.'
+      'Yes! That is our primary superpower. Rather than coordinating between a disconnected software contractor and a separate video agency, Veyomint can design and code your application while simultaneously producing its animated product demo, landing page, and social promo assets.'
   },
   {
     category: 'technology',
@@ -39,7 +39,7 @@ export const FAQS: FAQ[] = [
   },
   {
     category: 'process',
-    question: 'How do I start a project with GPRS Tech?',
+    question: 'How do I start a project with Veyomint?',
     answer:
       'Head to our Contact page and fill out the interactive project inquiry form, or connect directly through our verified LinkedIn or X profiles. We will review your goals and schedule a discovery call within 24–48 hours.'
   }

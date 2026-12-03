@@ -14,7 +14,7 @@ export const AnimationPortfolioPage: React.FC = () => {
     <div className={styles.page}>
       <SEO
         title="Animation Portfolio | 2D/3D Animation & Motion Graphics"
-        description="Watch 2D/3D character animation, motion graphics, and video production from GPRS Tech and the ToonAcharya creative pipeline."
+        description="Watch 2D/3D character animation, motion graphics, and video production from Veyomint and the ToonAcharya creative pipeline."
       />
 
       <div className="container">
@@ -28,7 +28,7 @@ export const AnimationPortfolioPage: React.FC = () => {
             <span className="text-gradient-creative">Visual Impact & Retention.</span>
           </h1>
           <p className={styles.hubSub}>
-            Explore character animation, 3D scene staging, explainer demos, and video editing produced under the ToonAcharya and GPRS Tech creative banner. Every video is engineered for narrative clarity and audience engagement.
+            Explore character animation, 3D scene staging, explainer demos, and video editing produced under the ToonAcharya and Veyomint creative banner. Every video is engineered for narrative clarity and audience engagement.
           </p>
         </section>
 

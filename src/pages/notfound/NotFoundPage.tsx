@@ -6,7 +6,7 @@ import { Home, Layers, Smartphone, Film } from 'lucide-react';
 export const NotFoundPage: React.FC = () => {
   return (
     <div style={{ padding: '6rem 0', textAlign: 'center' }}>
-      <SEO title="404 — Page Not Found" description="The page you are looking for does not exist on GPRS Tech." />
+      <SEO title="404 — Page Not Found" description="The page you are looking for does not exist on Veyomint." />
 
       <div className="container" style={{ maxWidth: '640px' }}>
         <span

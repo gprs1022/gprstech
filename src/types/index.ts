@@ -3,7 +3,7 @@ export type StudioType = 'technology' | 'creative';
 export type ProjectCategory = 'apps' | 'websites' | 'animation';
 
 export type AttributionType =
-  | 'GPRS Tech Client Project'
+  | 'Veyomint Client Project'
   | 'Founder Project'
   | 'Work Completed While Employed'
   | 'Internal Project'

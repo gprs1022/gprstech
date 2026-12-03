@@ -59,11 +59,11 @@ export const Header: React.FC = () => {
     <header className={`${styles.header} ${scrolled ? styles.scrolled : ''}`}>
       <div className={`container ${styles.headerContainer}`}>
         {/* Brand Logo & Name */}
-        <Link to="/" className={styles.brand} aria-label="GPRS Tech Home">
-          <img src={brandLogo} alt="GPRS Tech Logo" className={styles.logoImg} width="40" height="40" />
+        <Link to="/" className={styles.brand} aria-label="Veyomint Home">
+          <img src={brandLogo} alt="Veyomint Logo" className={styles.logoImg} width="40" height="40" />
           <div className={styles.brandText}>
             <span className={styles.brandTitle}>
-              GPRS <span className={styles.brandAccent}>TECH</span>
+              Veyo<span className={styles.brandAccent}>mint</span>
             </span>
             <span className={styles.brandSub}>STUDIO</span>
           </div>
@@ -216,7 +216,7 @@ export const Header: React.FC = () => {
                   </div>
                   <div>
                     <span className={styles.dropdownItemTitle}>Our Products</span>
-                    <span className={styles.dropdownItemDesc}>Apps &amp; games published by GPRS Tech</span>
+                    <span className={styles.dropdownItemDesc}>Apps &amp; games published by Veyomint</span>
                   </div>
                 </Link>
                 <div className={styles.dropdownDivider} />

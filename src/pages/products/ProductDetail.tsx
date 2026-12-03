@@ -50,7 +50,7 @@ export const ProductDetail: React.FC = () => {
     operatingSystem: product.platforms.map((p) => PLATFORM_LABELS[p]).join(', '),
     applicationCategory: product.category === 'game' ? 'GameApplication' : 'MobileApplication',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-    author: { '@type': 'Organization', name: 'GPRS Tech', url: 'https://gprstech.in' },
+    author: { '@type': 'Organization', name: 'Veyomint', url: 'https://gprstech.in' },
     ...(product.playStoreUrl && { installUrl: product.playStoreUrl }),
   };
 
@@ -309,7 +309,7 @@ export const ProductDetail: React.FC = () => {
               <div className={styles.infoRows}>
                 <div className={styles.infoRow}>
                   <span className={styles.infoKey}>Developer</span>
-                  <span className={styles.infoVal}>GPRS Tech</span>
+                  <span className={styles.infoVal}>Veyomint</span>
                 </div>
                 <div className={styles.infoRow}>
                   <span className={styles.infoKey}>Category</span>
@@ -393,7 +393,7 @@ export const ProductDetail: React.FC = () => {
 
             {/* CTA Card */}
             <div className={`surface-card ${styles.ctaSideCard}`}>
-              <span className="badge badge-tech">GPRS Tech</span>
+              <span className="badge badge-tech">Veyomint</span>
               <h4>Need a similar app?</h4>
               <p>We build mobile games and apps for Android and iOS. Let's talk.</p>
               <Link to="/contact?goal=startup" className="btn btn-primary" style={{ width: '100%', marginTop: '0.75rem' }}>
@@ -408,7 +408,7 @@ export const ProductDetail: React.FC = () => {
         {relatedProducts.length > 0 && (
           <section className={styles.relatedSection}>
             <div className="section-header">
-              <span className="badge badge-neutral eyebrow">More from GPRS Tech</span>
+              <span className="badge badge-neutral eyebrow">More from Veyomint</span>
               <h2>Related Products</h2>
             </div>
             <div className={styles.relatedGrid}>

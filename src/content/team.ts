@@ -34,9 +34,9 @@ export const TEAM_MEMBERS: TeamMember[] = [
     department: 'Leadership',
     status: 'Founder & Principal',
     photo: profileImg,
-    bio: 'Multi-disciplinary founder steering GPRS Tech with hands-on cross-platform mobile engineering (Flutter / Android), modern web platforms, and 3D digital animation storytelling.',
+    bio: 'Multi-disciplinary founder steering Veyomint with hands-on cross-platform mobile engineering (Flutter / Android), modern web platforms, and 3D digital animation storytelling.',
     detailedBio: [
-      'Pradeep leads GPRS Tech with hands-on architecture, engineering, and artistic direction. Having developed mobile tools with offline SQLite resilience and real-time Firebase backends, he operates at the direct intersection of code reliability and visual narrative.',
+      'Pradeep leads Veyomint with hands-on architecture, engineering, and artistic direction. Having developed mobile tools with offline SQLite resilience and real-time Firebase backends, he operates at the direct intersection of code reliability and visual narrative.',
       'In 2024–2026, Pradeep established the creative animation channel ToonAcharya, mastering 3D character staging, Blender pipeline workflows, and retention-focused video pacing on YouTube.',
       'He is committed to transparent client communication, honest attribution, and delivering clean, maintainable codebases owned 100% by the client.'
     ],
@@ -58,7 +58,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
       { project: 'THE SPRS Mobile Platform', role: 'Lead Android Architect' },
       { project: 'Mobimist Mobile Experience', role: 'Cross-platform Flutter Engineer' },
       { project: 'ToonAcharya Animation Showcase', role: 'Creator & 3D Animator' },
-      { project: 'GPRS Tech Brand Web Platform', role: 'Full-Stack Designer & Engineer' }
+      { project: 'Veyomint Brand Web Platform', role: 'Full-Stack Designer & Engineer' }
     ]
   },
   {
@@ -268,7 +268,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     ],
     keyContributions: [
       { project: 'SaaS Explainer Video Reels', role: 'Motion Choreographer' },
-      { project: 'GPRS Tech Motion Branding', role: 'Creative Animator' }
+      { project: 'Veyomint Motion Branding', role: 'Creative Animator' }
     ]
   },
   {

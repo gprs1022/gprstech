@@ -66,21 +66,21 @@ export const ContactPage: React.FC = () => {
   const handleOpenEmailApp = () => {
     const subject = encodeURIComponent(`Project Inquiry: ${formData.service} — ${formData.name || 'New Client'}`);
     const body = encodeURIComponent(
-      `Hello GPRS Tech Studio & Pradeep,\n\nName: ${formData.name || '[Your Name]'}\nEmail: ${formData.email || '[Your Email]'}\nCompany: ${formData.company || 'N/A'}\nService: ${formData.service}\nBudget Range: ${formData.budget}\nTarget Timeline: ${formData.timeline}\n\nProject Scope & Goals:\n${formData.message || '[Describe your project here]'}\n\nLooking forward to your response!`
+      `Hello Veyomint Studio & Pradeep,\n\nName: ${formData.name || '[Your Name]'}\nEmail: ${formData.email || '[Your Email]'}\nCompany: ${formData.company || 'N/A'}\nService: ${formData.service}\nBudget Range: ${formData.budget}\nTarget Timeline: ${formData.timeline}\n\nProject Scope & Goals:\n${formData.message || '[Describe your project here]'}\n\nLooking forward to your response!`
     );
     window.location.href = `mailto:${CONTACT_CONFIG.businessEmail}?subject=${subject}&body=${body}`;
   };
 
   const getWhatsAppUrl = () => {
-    const message = `Hello GPRS Tech Studio! My name is ${formData.name || 'a prospective client'}.\nI am interested in: ${formData.service}.\nBudget Tier: ${formData.budget}.\nProject Overview: ${formData.message || 'I would like to discuss a project with Pradeep Singh.'}`;
+    const message = `Hello Veyomint Studio! My name is ${formData.name || 'a prospective client'}.\nI am interested in: ${formData.service}.\nBudget Tier: ${formData.budget}.\nProject Overview: ${formData.message || 'I would like to discuss a project with Pradeep Singh.'}`;
     return `https://wa.me/${CONTACT_CONFIG.whatsappNumberInternational}?text=${encodeURIComponent(message)}`;
   };
 
   return (
     <div className={styles.page}>
       <SEO
-        title="Contact & Project Discovery | GPRS Tech Studio"
-        description="Initiate a project inquiry with GPRS Tech. Direct communication with founder Pradeep Singh via online brief, direct email, or instant WhatsApp."
+        title="Contact & Project Discovery | Veyomint Studio"
+        description="Initiate a project inquiry with Veyomint. Direct communication with founder Pradeep Singh via online brief, direct email, or instant WhatsApp."
       />
 
       <div className="container">

@@ -47,7 +47,7 @@ export const CompanyPage: React.FC = () => {
     {
       year: '2025',
       title: 'Dual-Studio Synergy & IoT Milestones',
-      desc: 'Formalized the GPRS Tech dual-studio model ("From Idea to Impact"), deploying integrated projects like SmartAgri IoT telemetry systems and Apex CRM web suites.'
+      desc: 'Formalized the Veyomint dual-studio model ("From Idea to Impact"), deploying integrated projects like SmartAgri IoT telemetry systems and Apex CRM web suites.'
     },
     {
       year: '2026+',
@@ -59,8 +59,8 @@ export const CompanyPage: React.FC = () => {
   return (
     <div className={styles.page}>
       <SEO
-        title="Company & Vision — GPRS Tech Studio"
-        description="Discover the origin, heritage, and dual-studio philosophy of GPRS Tech. Founded by Pradeep Singh to merge robust engineering with cinematic storytelling."
+        title="Company & Vision — Veyomint Studio"
+        description="Discover the origin, heritage, and dual-studio philosophy of Veyomint. Founded by Pradeep Singh to merge robust engineering with cinematic storytelling."
       />
 
       <div className="container">
@@ -87,7 +87,7 @@ export const CompanyPage: React.FC = () => {
             <span className="text-gradient-brand">Crafting Visual Stories.</span>
           </h1>
           <p className={styles.heroSub}>
-            GPRS Tech is an independent Technology & Creative Studio built on the belief that digital products reach their highest potential when robust software engineering meets compelling creative storytelling.
+            Veyomint is an independent Technology & Creative Studio built on the belief that digital products reach their highest potential when robust software engineering meets compelling creative storytelling.
           </p>
         </section>
 
@@ -96,7 +96,7 @@ export const CompanyPage: React.FC = () => {
           <div className={`surface-card ${styles.originCard}`}>
             <div className={styles.originContent}>
               <span className="badge badge-neutral">The Name & Heritage</span>
-              <h2 className={styles.originTitle}>The Origin of GPRS Tech</h2>
+              <h2 className={styles.originTitle}>The Origin of Veyomint</h2>
               <p className={styles.originText}>
                 While &ldquo;GPRS&rdquo; in telecommunications historically stood for General Packet Radio Service, in our studio it carries deep personal roots honoring the family lineage of founder Pradeep Singh:
               </p>
@@ -119,11 +119,11 @@ export const CompanyPage: React.FC = () => {
                 </div>
               </div>
               <p className={styles.originTextSecondary}>
-                Anchored in these values, GPRS Tech was established as a vehicle to combine technical discipline in software development with high-energy digital content production.
+                Anchored in these values, Veyomint was established as a vehicle to combine technical discipline in software development with high-energy digital content production.
               </p>
             </div>
             <div className={styles.originLogoFrame}>
-              <img src={brandLogo} alt="GPRS Tech Authoritative Logo" className={styles.originLogoImg} />
+              <img src={brandLogo} alt="Veyomint Authoritative Logo" className={styles.originLogoImg} />
             </div>
           </div>
         </section>

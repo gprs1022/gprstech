@@ -22,7 +22,7 @@ export const AppPortfolioPage: React.FC = () => {
     <div className={styles.page}>
       <SEO
         title="App Portfolio | Flutter & Android Mobile Applications"
-        description="Explore mobile applications engineered with Flutter and Android SDK by GPRS Tech founder Pradeep Singh. Verified offline SQLite architectures and clean UI."
+        description="Explore mobile applications engineered with Flutter and Android SDK by Veyomint founder Pradeep Singh. Verified offline SQLite architectures and clean UI."
       />
 
       <div className="container">

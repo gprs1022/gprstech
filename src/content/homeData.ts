@@ -262,13 +262,13 @@ export const INDUSTRIES_DATA: IndustryItem[] = [
   },
 ];
 
-// 15. WHY GPRS TECH — 4 PILLARS
+// 15. WHY VEYOMINT — 4 PILLARS
 export const WHY_GPRS_PILLARS = [
   {
     number: '01',
     title: 'One Partner. Two Studios.',
     subtitle: 'Technology + Creative Under One Roof',
-    description: 'Building software and creating the videos or graphics to promote it usually requires two separate agencies. GPRS Tech bridges engineering and creative production seamlessly.',
+    description: 'Building software and creating the videos or graphics to promote it usually requires two separate agencies. Veyomint bridges engineering and creative production seamlessly.',
     accent: 'blue',
   },
   {
@@ -298,7 +298,7 @@ export const WHY_GPRS_PILLARS = [
 export const TESTIMONIALS_DATA: TestimonialItem[] = [
   {
     id: 'test-1',
-    quote: 'GPRS Tech delivered our mobile IoT monitor with exceptional offline reliability. The Flutter app runs at a constant 60fps in the field, and local SQLite caching meant zero data loss in poor coverage.',
+    quote: 'Veyomint delivered our mobile IoT monitor with exceptional offline reliability. The Flutter app runs at a constant 60fps in the field, and local SQLite caching meant zero data loss in poor coverage.',
     author: 'Harish R.',
     role: 'Hardware Lead',
     company: 'AgriTech Systems',
@@ -308,7 +308,7 @@ export const TESTIMONIALS_DATA: TestimonialItem[] = [
   },
   {
     id: 'test-2',
-    quote: 'The dual capability of GPRS Tech was a game changer for us. They engineered our internal CRM dashboard and simultaneously produced a stunning 60-second animated product explainer for our investors.',
+    quote: 'The dual capability of Veyomint was a game changer for us. They engineered our internal CRM dashboard and simultaneously produced a stunning 60-second animated product explainer for our investors.',
     author: 'Vikram S.',
     role: 'Operations Director',
     company: 'Apex Logistics',
@@ -345,7 +345,7 @@ export const HOME_FAQS: HomeFaqItem[] = [
   {
     id: 'faq-3',
     category: 'capabilities',
-    question: 'Can GPRS Tech build both our software and our animated product video?',
+    question: 'Can Veyomint build both our software and our animated product video?',
     answer: 'Yes! That is our primary differentiator. Rather than hiring a separate software agency and a disconnected video production house, our Technology Studio and Creative Studio work in tandem. As developers finalize features, our animators use production UI assets to create marketing explainers, reels, and tutorials.',
   },
   {

@@ -51,7 +51,7 @@ export const TechnologyStudioPage: React.FC = () => {
     <div className={styles.page}>
       <SEO
         title="Technology Studio | Mobile Apps, Web Applications & Custom Software"
-        description="GPRS Tech Technology Studio delivers robust Flutter & Android mobile apps, responsive React web platforms, custom internal tools, and UI/UX design systems."
+        description="Veyomint Technology Studio delivers robust Flutter & Android mobile apps, responsive React web platforms, custom internal tools, and UI/UX design systems."
       />
 
       <div className="container">

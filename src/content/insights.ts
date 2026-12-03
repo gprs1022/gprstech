@@ -8,7 +8,7 @@ export const INSIGHTS: Insight[] = [
       'Building a powerful mobile app or website is only half the battle. Without visual clarity, motion, and compelling storytelling, brilliant software remains invisible.',
     content: [
       'In today’s crowded digital landscape, hundreds of apps and websites launch every single day. Most of them fail not because of flawed algorithms or broken code, but because they fail to communicate their value to the people who need them.',
-      'At GPRS Tech, we founded our studio around a foundational principle: Technology and Creativity are not separate silos — they are two halves of the same product journey.',
+      'At Veyomint, we founded our studio around a foundational principle: Technology and Creativity are not separate silos — they are two halves of the same product journey.',
       'When an app developer works side-by-side with an animator or motion designer, magic happens. The user onboarding feels intuitive. The product demo video explains complex architecture in 45 seconds. The brand identity reflects the technical precision of the engineering underneath.',
       'From Idea to Impact requires code that works flawlessly and storytelling that moves people. That is what our dual-studio model delivers.'
     ],
@@ -45,7 +45,7 @@ export const INSIGHTS: Insight[] = [
     content: [
       'Screen recordings with monotone voiceovers are where conversions go to die. Modern audiences are conditioned by high-tempo social video and cinematic gaming trailers.',
       'By bringing 3D depth, dynamic camera staging, rhythmic sound effects, and kinetic typography into product demos, you can elevate software features into visceral experiences.',
-      'In our animation work at ToonAcharya and GPRS Tech, we analyze retention graphs down to the second. By introducing visual hooks and audio pattern interrupts every 4 to 6 seconds, average view durations can double.',
+      'In our animation work at ToonAcharya and Veyomint, we analyze retention graphs down to the second. By introducing visual hooks and audio pattern interrupts every 4 to 6 seconds, average view durations can double.',
       'Learn how to storyboard and choreograph UI animation that explains value without boring your audience.'
     ],
     author: 'Pradeep Singh',

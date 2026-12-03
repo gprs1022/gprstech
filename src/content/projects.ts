@@ -5,23 +5,23 @@ export const PROJECTS: Project[] = [
   {
     id: 'gprs-tech-web',
     slug: 'gprs-tech-web-platform',
-    title: 'GPRS Tech Digital Brand Platform',
+    title: 'Veyomint Digital Brand Platform',
     category: 'websites',
     studio: 'technology',
     attribution: 'Internal Project',
     headline: 'High-performance React & TypeScript web platform with custom dual-studio design tokens.',
     summary:
-      'The official online headquarters for GPRS Tech. Engineered with React 19, TypeScript, and Vite, featuring an interactive dual-studio experience, custom responsive design tokens, and comprehensive technical SEO.',
+      'The official online headquarters for Veyomint. Engineered with React 19, TypeScript, and Vite, featuring an interactive dual-studio experience, custom responsive design tokens, and comprehensive technical SEO.',
     publishable: true,
     featured: true,
     platform: ['Web', 'Responsive Desktop & Mobile'],
     technologies: ['React 19', 'TypeScript', 'Vite', 'CSS Custom Properties', 'React Router'],
-    clientOrContext: 'GPRS Tech Internal Studio',
+    clientOrContext: 'Veyomint Internal Studio',
     year: '2026',
     role: ['Product Architecture', 'UI/UX Design', 'Full-stack Frontend', 'Design Tokens', 'Technical SEO'],
     coverImage: '/banner.png',
     problemOrBrief:
-      'GPRS Tech required a cohesive digital home to establish its dual identity as both an elite Technology Studio (mobile/web/software) and a dynamic Creative Studio (animation/video/branding) without confusing visitors.',
+      'Veyomint required a cohesive digital home to establish its dual identity as both an elite Technology Studio (mobile/web/software) and a dynamic Creative Studio (animation/video/branding) without confusing visitors.',
     goalsAndScope: [
       'Create an immediate, striking first impression using the authoritative electric blue, cyan, and vivid lime green brand identity.',
       'Allow visitors to self-select between Technology and Creative services within seconds.',
@@ -52,12 +52,12 @@ export const PROJECTS: Project[] = [
       {
         type: 'image',
         url: '/banner.png',
-        caption: 'The official GPRS Tech dual-studio brand composition uniting software engineering with creative storytelling.'
+        caption: 'The official Veyomint dual-studio brand composition uniting software engineering with creative storytelling.'
       },
       {
         type: 'image',
         url: brandLogo,
-        caption: 'Authoritative circular GPRS Tech 3D mark combining electric blue, organic white, and vivid emerald-to-lime green.'
+        caption: 'Authoritative circular Veyomint 3D mark combining electric blue, organic white, and vivid emerald-to-lime green.'
       }
     ]
   },

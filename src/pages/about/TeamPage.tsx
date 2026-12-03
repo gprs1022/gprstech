@@ -39,7 +39,7 @@ export const TeamPage: React.FC = () => {
   return (
     <div className={styles.page}>
       <SEO
-        title="Meet the People — GPRS Tech Studio Team"
+        title="Meet the People — Veyomint Studio Team"
         description="Meet the ironmen and minds silently curating to solve real-world problems with their hardcore engineering and creative animation skills."
       />
 
@@ -128,7 +128,7 @@ export const TeamPage: React.FC = () => {
 
           <div className={styles.joinContent}>
             <span className="badge badge-tech" style={{ alignSelf: 'flex-start' }}>Recruitment & Collaboration Roster</span>
-            <h2 className={styles.joinTitle}>Want to experience Life at GPRS Tech?</h2>
+            <h2 className={styles.joinTitle}>Want to experience Life at Veyomint?</h2>
             <p className={styles.joinText}>
               We love to work with talented and hardworking people. Check out our open collaboration roster or drop an email to collaborate on upcoming client projects.
             </p>

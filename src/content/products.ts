@@ -1,5 +1,5 @@
 // =============================================================================
-// GPRS TECH — PRODUCTS CONTENT COLLECTION
+// VEYOMINT — PRODUCTS CONTENT COLLECTION
 // Centralized data for all games, apps & digital products.
 // Each product auto-generates: detail page, privacy policy page, support page.
 // =============================================================================
@@ -371,7 +371,7 @@ export const PRODUCTS: Product[] = [
     shortDescription:
       'Fast, 100% on-device document scanner & PDF utility app. Auto-edge detection, ID Card mode, KYC watermarking, and Exact-KB PDF compression.',
     description:
-      'KagazGo is a fast, lightweight, and 100% on-device document scanner and PDF utility manager developed by GPRS Tech. Turn your smartphone into a secure pocket scanner: digitize documents with Google ML Kit auto-edge detection, capture two-sided ID cards (Aadhaar & PAN) onto a single page, stamp anti-fraud KYC watermarks, compress PDFs to exact KB thresholds for official recruitment portals, and merge files without ever transmitting your sensitive records to external cloud servers.',
+      'KagazGo is a fast, lightweight, and 100% on-device document scanner and PDF utility manager developed by Veyomint. Turn your smartphone into a secure pocket scanner: digitize documents with Google ML Kit auto-edge detection, capture two-sided ID cards (Aadhaar & PAN) onto a single page, stamp anti-fraud KYC watermarks, compress PDFs to exact KB thresholds for official recruitment portals, and merge files without ever transmitting your sensitive records to external cloud servers.',
     category: 'utility',
     status: 'live',
     platforms: ['android'],
@@ -448,7 +448,7 @@ export const PRODUCTS: Product[] = [
       {
         question: 'How can I reach support for KagazGo?',
         answer:
-          'You can contact the GPRS Tech support team anytime at contact@gprstech.com or gprspradeep@gmail.com for inquiries or assistance.',
+          'You can contact the Veyomint support team anytime at contact@gprstech.com or gprspradeep@gmail.com for inquiries or assistance.',
       },
     ],
     supportEmail: 'contact@gprstech.com',

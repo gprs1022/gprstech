@@ -18,7 +18,7 @@ export const ServicesPage: React.FC = () => {
     <div className={styles.page}>
       <SEO
         title="Services Overview | Technology & Creative Studio"
-        description="Explore GPRS Tech studio services: Mobile app development, modern websites, custom software, 2D/3D animation, explainer videos, and combined growth engagements."
+        description="Explore Veyomint studio services: Mobile app development, modern websites, custom software, 2D/3D animation, explainer videos, and combined growth engagements."
       />
 
       <div className="container">
@@ -32,7 +32,7 @@ export const ServicesPage: React.FC = () => {
             <span className="text-gradient-brand">What Are You Looking to Create?</span>
           </h1>
           <p className={styles.heroSub}>
-            GPRS Tech bridges the gap between software development and visual storytelling. Choose between our dedicated Technology Studio, Creative Studio, or combine both for maximum market impact.
+            Veyomint bridges the gap between software development and visual storytelling. Choose between our dedicated Technology Studio, Creative Studio, or combine both for maximum market impact.
           </p>
         </section>
 
@@ -166,7 +166,7 @@ export const ServicesPage: React.FC = () => {
           <div className="section-header">
             <span className="badge badge-neutral eyebrow">Got Questions?</span>
             <h2>Frequently Asked Questions</h2>
-            <p>Everything you need to know about partnering with GPRS Tech.</p>
+            <p>Everything you need to know about partnering with Veyomint.</p>
           </div>
 
           <div className={styles.faqList}>

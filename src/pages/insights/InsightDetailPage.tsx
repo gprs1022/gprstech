@@ -38,7 +38,7 @@ export const InsightDetailPage: React.FC = () => {
                 <img src={brandLogo} alt={insight.author} className={styles.authorImg} />
                 <div>
                   <span className={styles.authorName}>{insight.author}</span>
-                  <span className={styles.authorTitle}>Founder, GPRS Tech</span>
+                  <span className={styles.authorTitle}>Founder, Veyomint</span>
                 </div>
               </div>
               <div className={styles.metaItems}>

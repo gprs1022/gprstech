@@ -13,7 +13,7 @@ export const PortfolioHubPage: React.FC = () => {
     <div className={styles.page}>
       <SEO
         title="Portfolio Hub | Mobile Apps, Websites & Animation"
-        description="Explore selected mobile apps, modern web platforms, and animation projects from GPRS Tech and founder Pradeep Singh with transparent attribution."
+        description="Explore selected mobile apps, modern web platforms, and animation projects from Veyomint and founder Pradeep Singh with transparent attribution."
       />
 
       <div className="container">
@@ -27,7 +27,7 @@ export const PortfolioHubPage: React.FC = () => {
             <span className="text-gradient-brand">Real Digital Experiences.</span>
           </h1>
           <p className={styles.hubSub}>
-            Explore selected mobile apps, websites, and animation projects, including the work and contributions of GPRS Tech founder Pradeep Singh. Every project reflects transparent ownership and honest role attribution.
+            Explore selected mobile apps, websites, and animation projects, including the work and contributions of Veyomint founder Pradeep Singh. Every project reflects transparent ownership and honest role attribution.
           </p>
         </section>
 
@@ -96,7 +96,7 @@ export const PortfolioHubPage: React.FC = () => {
           <div>
             <h3 className={styles.noticeHeading}>Our Public Attribution Commitment</h3>
             <p className={styles.noticeText}>
-              GPRS Tech adheres to strict truth-in-advertising principles. We clearly distinguish between GPRS Tech Studio engagements, founder independent projects, work completed while employed, and internal design concepts. We never present employment work as contracted agency clients, nor do we fabricate fake client testimonials.
+              Veyomint adheres to strict truth-in-advertising principles. We clearly distinguish between Veyomint Studio engagements, founder independent projects, work completed while employed, and internal design concepts. We never present employment work as contracted agency clients, nor do we fabricate fake client testimonials.
             </p>
           </div>
         </section>

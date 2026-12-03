@@ -21,8 +21,8 @@ export const CareersPage: React.FC = () => {
   return (
     <div style={{ paddingBottom: '6rem' }}>
       <SEO
-        title="Careers & Collaborations — GPRS Tech Studio"
-        description="Explore opportunities at GPRS Tech. We operate with radical transparency: no fake job postings, craftsman values, and open portfolio expressions of interest."
+        title="Careers & Collaborations — Veyomint Studio"
+        description="Explore opportunities at Veyomint. We operate with radical transparency: no fake job postings, craftsman values, and open portfolio expressions of interest."
       />
 
       <div className="container">
@@ -81,12 +81,12 @@ export const CareersPage: React.FC = () => {
                 There are no published openings at the moment
               </h3>
               <p style={{ color: 'var(--text-secondary)', fontSize: '1rem', lineHeight: 1.6, maxWidth: '620px', margin: '0 auto 2rem auto' }}>
-                GPRS Tech is currently operating efficiently with core leadership and dedicated project partners. However, we are always eager to meet talented Flutter engineers, full-stack TypeScript developers, and 3D Blender animators for upcoming contract collaborations.
+                Veyomint is currently operating efficiently with core leadership and dedicated project partners. However, we are always eager to meet talented Flutter engineers, full-stack TypeScript developers, and 3D Blender animators for upcoming contract collaborations.
               </p>
 
               <div style={{ display: 'flex', justifyContent: 'center', gap: '1rem', flexWrap: 'wrap' }}>
                 <a
-                  href={`mailto:${CONTACT_CONFIG.businessEmail}?subject=${encodeURIComponent('Expression of Interest / Portfolio: [Your Discipline]')}&body=${encodeURIComponent('Hi Pradeep and GPRS Tech Team,\n\nI love your focus on software engineering and visual storytelling. Here is a link to my GitHub / Portfolio / Reel:\n\n[Link]\n\nMy primary proficiencies:\n- [Tech / Art Stack]\n\nBest regards,\n[Your Name]')}`}
+                  href={`mailto:${CONTACT_CONFIG.businessEmail}?subject=${encodeURIComponent('Expression of Interest / Portfolio: [Your Discipline]')}&body=${encodeURIComponent('Hi Pradeep and Veyomint Team,\n\nI love your focus on software engineering and visual storytelling. Here is a link to my GitHub / Portfolio / Reel:\n\n[Link]\n\nMy primary proficiencies:\n- [Tech / Art Stack]\n\nBest regards,\n[Your Name]')}`}
                   className="btn btn-primary"
                 >
                   <Mail size={16} />

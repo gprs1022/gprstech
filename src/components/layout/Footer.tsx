@@ -18,7 +18,7 @@ export const Footer: React.FC = () => {
             <span className="badge badge-tech">Start Your Journey</span>
             <h3 className={styles.footerCtaTitle}>Have an idea worth building or a story worth telling?</h3>
             <p className={styles.footerCtaSub}>
-              From cross-platform Flutter apps and full-stack web platforms to cinematic 3D animation and high-retention video, GPRS Tech delivers from idea to impact.
+              From cross-platform Flutter apps and full-stack web platforms to cinematic 3D animation and high-retention video, Veyomint delivers from idea to impact.
             </p>
           </div>
           <div className={styles.footerCtaActions}>
@@ -27,7 +27,7 @@ export const Footer: React.FC = () => {
               <ArrowUpRight size={16} />
             </Link>
             <a
-              href={`https://wa.me/${CONTACT_CONFIG.whatsappNumberInternational}?text=${encodeURIComponent('Hello GPRS Tech Studio! I would like to inquire about a project.')}`}
+              href={`https://wa.me/${CONTACT_CONFIG.whatsappNumberInternational}?text=${encodeURIComponent('Hello Veyomint Studio! I would like to inquire about a project.')}`}
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-secondary"
@@ -44,9 +44,9 @@ export const Footer: React.FC = () => {
         {/* Brand Column */}
         <div className={styles.footerBrandCol}>
           <Link to="/" className={styles.brandLink}>
-            <img src={brandLogo} alt="GPRS Tech Logo" className={styles.footerLogo} width="40" height="40" />
+            <img src={brandLogo} alt="Veyomint Logo" className={styles.footerLogo} width="40" height="40" />
             <span className={styles.footerBrandName}>
-              GPRS <span className="text-gradient-brand">TECH</span>
+              Veyo<span className="text-gradient-brand">mint</span>
             </span>
           </Link>
           <p className={styles.footerTagline}>

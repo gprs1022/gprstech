@@ -18,14 +18,14 @@ export const ProductSupport: React.FC = () => {
 
   const hasFaq = product.faq && product.faq.length > 0;
   const whatsappMsg = encodeURIComponent(
-    `Hello GPRS Tech! I need support for ${product.name}. `
+    `Hello Veyomint! I need support for ${product.name}. `
   );
 
   return (
     <div className={styles.page}>
       <SEO
         title={`Support — ${product.name}`}
-        description={`Get help with ${product.name}. Browse FAQs or contact GPRS Tech support directly.`}
+        description={`Get help with ${product.name}. Browse FAQs or contact Veyomint support directly.`}
       />
 
       <div className="container">
@@ -103,7 +103,7 @@ export const ProductSupport: React.FC = () => {
 
               <div className={styles.contactCards}>
                 <a
-                  href={`mailto:${product.supportEmail}?subject=Support: ${encodeURIComponent(product.name)}&body=Hi GPRS Tech,%0A%0AI need help with ${encodeURIComponent(product.name)}.%0A%0ADevice: %0AAndroid version: %0AIssue description:%0A`}
+                  href={`mailto:${product.supportEmail}?subject=Support: ${encodeURIComponent(product.name)}&body=Hi Veyomint,%0A%0AI need help with ${encodeURIComponent(product.name)}.%0A%0ADevice: %0AAndroid version: %0AIssue description:%0A`}
                   className={styles.contactCard}
                   id="support-email"
                 >
@@ -129,7 +129,7 @@ export const ProductSupport: React.FC = () => {
                   </div>
                   <div>
                     <h3>WhatsApp</h3>
-                    <p>Chat directly with GPRS Tech support</p>
+                    <p>Chat directly with Veyomint support</p>
                     <span className={styles.contactCardLink}>Open WhatsApp →</span>
                   </div>
                 </a>

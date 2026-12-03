@@ -104,8 +104,8 @@ export const TechnologiesPage: React.FC = () => {
   return (
     <div className={styles.techPageContainer}>
       <SEO
-        title="Our Technology Stack & Tooling — GPRS Tech Studio"
-        description="Explore the battle-tested technologies and tools behind GPRS Tech: Figma, Flutter, React, Express, MongoDB, MySQL, Firebase, Blender, and Android."
+        title="Our Technology Stack & Tooling — Veyomint Studio"
+        description="Explore the battle-tested technologies and tools behind Veyomint: Figma, Flutter, React, Express, MongoDB, MySQL, Firebase, Blender, and Android."
       />
 
       <div className="container">

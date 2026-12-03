@@ -25,7 +25,7 @@ export const BlogPostPage: React.FC = () => {
   if (!post) {
     return (
       <div className="container" style={{ padding: '6rem 0', textAlign: 'center' }}>
-        <SEO title="Article Not Found — GPRS Tech Insights" description="The requested article does not exist." />
+        <SEO title="Article Not Found — Veyomint Insights" description="The requested article does not exist." />
         <div style={{ maxWidth: '600px', margin: '0 auto' }}>
           <BookOpen size={48} style={{ color: 'var(--color-tech-cyan)', marginBottom: '1.5rem' }} />
           <h1 style={{ fontSize: '2rem', marginBottom: '1rem' }}>Article Not Found</h1>
@@ -55,7 +55,7 @@ export const BlogPostPage: React.FC = () => {
 
   return (
     <div style={{ paddingBottom: '6rem' }}>
-      <SEO title={`${post.title} — GPRS Tech`} description={post.summary} />
+      <SEO title={`${post.title} — Veyomint`} description={post.summary} />
 
       <div className="container">
         <Breadcrumbs items={[{ label: 'Blogs & Insights', path: '/blog' }, { label: post.title }]} />
@@ -90,7 +90,7 @@ export const BlogPostPage: React.FC = () => {
               />
               <div>
                 <span style={{ display: 'block', fontSize: '0.95rem', fontWeight: 700, color: '#FFFFFF' }}>{post.author}</span>
-                <span style={{ display: 'block', fontSize: '0.78rem', color: 'var(--text-muted)' }}>Founder & Principal, GPRS Tech</span>
+                <span style={{ display: 'block', fontSize: '0.78rem', color: 'var(--text-muted)' }}>Founder & Principal, Veyomint</span>
               </div>
             </div>
 

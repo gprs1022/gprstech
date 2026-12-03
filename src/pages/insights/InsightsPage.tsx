@@ -18,7 +18,7 @@ export const InsightsPage: React.FC = () => {
     <div className={styles.page}>
       <SEO
         title="Insights & Notes | Mobile Engineering & Animation"
-        description="Read technical breakdowns, mobile architecture guides, and creative animation production notes from GPRS Tech founder Pradeep Singh."
+        description="Read technical breakdowns, mobile architecture guides, and creative animation production notes from Veyomint founder Pradeep Singh."
       />
 
       <div className="container">

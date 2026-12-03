@@ -44,7 +44,7 @@ export const ProductsPage: React.FC = () => {
     <div className={styles.page}>
       <SEO
         title="Products — Apps, Games & Digital Experiences"
-        description="Explore apps, games, and digital products built and published by GPRS Tech. Each product comes with full details, screenshots, and a dedicated privacy policy."
+        description="Explore apps, games, and digital products built and published by Veyomint. Each product comes with full details, screenshots, and a dedicated privacy policy."
       />
 
       {/* ── Hero ─────────────────────────────────────────────────────── */}
@@ -52,13 +52,13 @@ export const ProductsPage: React.FC = () => {
         <div className="container">
           <div className={styles.heroInner}>
             <span className={`badge badge-tech ${styles.eyebrow}`}>
-              <Gamepad2 size={13} /> Built by GPRS Tech
+              <Gamepad2 size={13} /> Built by Veyomint
             </span>
             <h1 className={styles.heroTitle}>
               Our Products
             </h1>
             <p className={styles.heroSubtitle}>
-              Apps, games, and digital experiences shipped by GPRS Tech.
+              Apps, games, and digital experiences shipped by Veyomint.
               Every product comes with full documentation and a dedicated privacy policy.
             </p>
             <div className={styles.heroStats}>
@@ -175,7 +175,7 @@ export const ProductsPage: React.FC = () => {
         <div className="container">
           <div className={styles.ctaBox}>
             <span className="badge badge-creative">Have an Idea?</span>
-            <h2 className={styles.ctaTitle}>Let GPRS Tech Build Your Next App</h2>
+            <h2 className={styles.ctaTitle}>Let Veyomint Build Your Next App</h2>
             <p className={styles.ctaText}>
               From concept to the Play Store — we handle design, development, and launch.
             </p>

@@ -36,7 +36,7 @@ export const LIFE_ENTRIES: LifeEntry[] = [
     category: 'Design Exploration',
     date: 'December 2025',
     explanation:
-      'Exploration of warm golden-hour lighting, environmental depth, and cultural warmth in animated storytelling. Designed with contrasting cyan and vivid lime ribbon accents reflecting the GPRS Tech visual signature.',
+      'Exploration of warm golden-hour lighting, environmental depth, and cultural warmth in animated storytelling. Designed with contrasting cyan and vivid lime ribbon accents reflecting the Veyomint visual signature.',
     mediaUrl: animVillageSceneImg,
     mediaType: 'image',
     caption: 'Completed cinematic frame: Wise grandfather recounting folklore tales under the village banyan tree at sunset.',

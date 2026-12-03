@@ -23,7 +23,7 @@ export const DocGuidePage: React.FC = () => {
   if (!doc) {
     return (
       <div className="container" style={{ padding: '6rem 0', textAlign: 'center' }}>
-        <SEO title="Documentation Guide Not Found — GPRS Tech" description="The requested documentation guide does not exist." />
+        <SEO title="Documentation Guide Not Found — Veyomint" description="The requested documentation guide does not exist." />
         <div style={{ maxWidth: '600px', margin: '0 auto' }}>
           <BookOpen size={48} style={{ color: 'var(--color-tech-cyan)', marginBottom: '1.5rem' }} />
           <h1 style={{ fontSize: '2rem', marginBottom: '1rem' }}>Guide Not Found</h1>
@@ -47,7 +47,7 @@ export const DocGuidePage: React.FC = () => {
 
   return (
     <div style={{ paddingBottom: '6rem' }}>
-      <SEO title={`${doc.title} — GPRS Tech Documentation`} description={doc.overview} />
+      <SEO title={`${doc.title} — Veyomint Documentation`} description={doc.overview} />
 
       <div className="container">
         <Breadcrumbs items={[{ label: 'Documentation', path: '/docs' }, { label: doc.title }]} />

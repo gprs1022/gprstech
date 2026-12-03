@@ -10,12 +10,12 @@ interface SEOProps {
 
 export const SEO: React.FC<SEOProps> = ({
   title,
-  description = 'GPRS Tech brings technology and creativity together — mobile apps, modern web applications, 2D/3D animation, and video content that moves brands.',
+  description = 'Veyomint brings technology and creativity together — mobile apps, modern web applications, 2D/3D animation, and video content that moves brands.',
   canonicalPath = '',
   ogType = 'website',
   ogImage = '/banner.png'
 }) => {
-  const fullTitle = `${title} | GPRS Tech`;
+  const fullTitle = title.includes('Veyomint') ? title : `${title} | Veyomint`;
 
   useEffect(() => {
     document.title = fullTitle;
@@ -43,7 +43,7 @@ export const SEO: React.FC<SEOProps> = ({
     updateOrCreateMeta('og:title', fullTitle);
     updateOrCreateMeta('og:description', description);
     updateOrCreateMeta('og:type', ogType);
-    updateOrCreateMeta('og:image', ogImage);
+    updateOrCreateMeta('og:image', new URL(ogImage, window.location.origin).href);
 
     // Scroll to top on new page load
     window.scrollTo({ top: 0, behavior: 'instant' });

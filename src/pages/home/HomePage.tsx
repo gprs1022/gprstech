@@ -21,7 +21,6 @@ import {
 import styles from './HomePage.module.css';
 
 import brandLogo from '../../assets/brand/logo.png';
-import bannerImg from '../../assets/brand/banner.png';
 import founderImg from '../../assets/profiles/profile.png';
 import image1 from '../../assets/thumbnails/image1.png';
 import image2 from '../../assets/thumbnails/image2.png';
@@ -133,8 +132,8 @@ export const HomePage: React.FC = () => {
   return (
     <div className={styles.page}>
       <SEO
-        title="GPRS Tech | Mobile Apps, Web, AI & Creative Studio"
-        description="GPRS Tech builds mobile apps, websites, custom software and AI-powered digital products while creating animation, motion graphics and visual content for modern brands."
+        title="Veyomint | Mobile Apps, Web, AI & Creative Studio"
+        description="Veyomint builds mobile apps, websites, custom software and AI-powered digital products while creating animation, motion graphics and visual content for modern brands."
       />
 
       {/* ===================================================================
@@ -159,7 +158,7 @@ export const HomePage: React.FC = () => {
             </h1>
 
             <p className={styles.heroSubtext}>
-              From mobile apps and immersive websites to AI-powered systems, animation and digital experiences, GPRS Tech brings technology and creativity together to help ambitious brands build, launch and grow.
+              From mobile apps and immersive websites to AI-powered systems, animation and digital experiences, Veyomint brings technology and creativity together to help ambitious brands build, launch and grow.
             </p>
 
             <div className={styles.heroActions}>
@@ -177,7 +176,7 @@ export const HomePage: React.FC = () => {
             </div>
           </div>
 
-          {/* Digital Ecosystem Composition (Left: Tech Mockup, Center: GPRS TECH mark, Right: Creative Mockup) */}
+          {/* Digital Ecosystem Composition (Left: Tech Mockup, Center: VEYOMINT mark, Right: Creative Mockup) */}
           <div className={styles.heroCompositionWrapper}>
             <div className={styles.heroCompositionCard}>
               {/* Left Side: Technology */}
@@ -190,7 +189,7 @@ export const HomePage: React.FC = () => {
                     <span style={{ fontSize: '0.72rem', color: '#64748B', marginLeft: '6px' }}>AppArchitecture.dart</span>
                   </div>
                   <div>
-                    <span style={{ color: '#F43F5E' }}>class</span> <span style={{ color: '#38BDF8' }}>GprsTechStudio</span> <span style={{ color: '#F43F5E' }}>extends</span> <span style={{ color: '#A855F7' }}>ProductionCore</span> {'{'}<br />
+                    <span style={{ color: '#F43F5E' }}>class</span> <span style={{ color: '#38BDF8' }}>VeyomintStudio</span> <span style={{ color: '#F43F5E' }}>extends</span> <span style={{ color: '#A855F7' }}>ProductionCore</span> {'{'}<br />
                     &nbsp;&nbsp;<span style={{ color: '#64748B' }}>// Flutter 60fps Native Engine</span><br />
                     &nbsp;&nbsp;<span style={{ color: '#10B981' }}>final</span> engine = <span style={{ color: '#38BDF8' }}>PlatformChannels</span>.active();<br />
                     &nbsp;&nbsp;<span style={{ color: '#10B981' }}>final</span> cloud = <span style={{ color: '#38BDF8' }}>FirebaseSuite</span>.realtime();<br />
@@ -212,10 +211,10 @@ export const HomePage: React.FC = () => {
                 </div>
               </div>
 
-              {/* Center: GPRS TECH Pulse */}
+              {/* Center: VEYOMINT Pulse */}
               <div className={styles.compCenterConnector}>
                 <div className={styles.compCenterBadge}>
-                  <img src={brandLogo} alt="GPRS Tech Studio Logo" style={{ width: 44, height: 44, objectFit: 'contain' }} />
+                  <img src={brandLogo} alt="Veyomint Studio Logo" style={{ width: 44, height: 44, objectFit: 'contain' }} />
                   <div className={styles.compCenterPulse} />
                 </div>
                 <span className={styles.compConnectorLabel}>
@@ -401,7 +400,7 @@ export const HomePage: React.FC = () => {
               Build the Product. Then Tell Its Story.
             </h3>
             <p className={styles.integratedSubtitle}>
-              For teams that need more than development, GPRS Tech can combine engineering and creative production into one coordinated workflow.
+              For teams that need more than development, Veyomint can combine engineering and creative production into one coordinated workflow.
             </p>
 
             <div className={styles.workflowStepsRow}>
@@ -517,7 +516,7 @@ export const HomePage: React.FC = () => {
             <div className={styles.featuredCaseStudyCard}>
               <div className={styles.caseStudyVisual}>
                 <img
-                  src={bannerImg}
+                  src={'/banner.png'}
                   alt={featuredPrimary.title}
                   className={styles.caseStudyImg}
                 />
@@ -562,7 +561,7 @@ export const HomePage: React.FC = () => {
             {secondaryProjects.map((p) => (
               <div key={p.id} className={styles.secondaryCard}>
                 <div className={styles.secondaryCardImgWrap}>
-                  <img src={bannerImg} alt={p.title} className={styles.secondaryCardImg} />
+                  <img src={'/banner.png'} alt={p.title} className={styles.secondaryCardImg} />
                   <span
                     className={`badge ${p.studio === 'technology' ? 'badge-tech' : 'badge-creative'}`}
                     style={{ position: 'absolute', top: 12, left: 12, fontSize: '0.7rem' }}
@@ -752,7 +751,7 @@ export const HomePage: React.FC = () => {
         <div className="container">
           <div className={styles.sectionHeader}>
             <span className={`${styles.sectionEyebrow} badge badge-neutral`} style={{ color: '#C084FC', borderColor: 'rgba(168, 85, 247, 0.4)' }}>
-              <Bot size={14} /> GPRS AI & AUTOMATION
+              <Bot size={14} /> VEYOMINT AI & AUTOMATION
             </span>
             <h2 className={styles.sectionTitle}>Put AI to Work Inside Your Business.</h2>
             <p className={styles.sectionSubtitle}>
@@ -977,17 +976,17 @@ export const HomePage: React.FC = () => {
       </section>
 
       {/* ===================================================================
-          15. WHY GPRS TECH (4 PILLARS)
+          15. WHY VEYOMINT (4 PILLARS)
           =================================================================== */}
       <section className={styles.whyGprsSection}>
         <div className="container">
           <div className={styles.sectionHeader}>
             <span className={`${styles.sectionEyebrow} badge badge-neutral`}>
-              WHY GPRS TECH
+              WHY VEYOMINT
             </span>
             <h2 className={styles.sectionTitle}>More Than a Development Vendor.</h2>
             <p className={styles.sectionSubtitle}>
-              Traditional agencies force you to juggle separate dev houses and video studios. GPRS Tech bridges both with founder craftsmanship.
+              Traditional agencies force you to juggle separate dev houses and video studios. Veyomint bridges both with founder craftsmanship.
             </p>
           </div>
 
@@ -1045,7 +1044,7 @@ export const HomePage: React.FC = () => {
           <div className={styles.founderCard}>
             <div className={styles.founderPortraitCol}>
               <div className={styles.founderPortraitFrame}>
-                <img src={founderImg} alt="Pradeep Singh Founder GPRS Tech" className={styles.founderImg} />
+                <img src={founderImg} alt="Pradeep Singh Founder Veyomint" className={styles.founderImg} />
               </div>
               <span className="badge badge-tech" style={{ fontSize: '0.75rem' }}>Founder-Led Craft</span>
             </div>
@@ -1055,12 +1054,12 @@ export const HomePage: React.FC = () => {
                 BUILT WITH INTENT
               </span>
               <h3 className={styles.founderName}>{BRAND.founder.name}</h3>
-              <span className={styles.founderRoleText}>Founder & Technical Director — GPRS Tech</span>
+              <span className={styles.founderRoleText}>Founder & Technical Director — Veyomint</span>
               <p className={styles.founderParagraph}>
-                "GPRS Tech was built around a simple idea: businesses shouldn't have to coordinate multiple disconnected teams just to build and communicate a digital product."
+                "Veyomint was built around a simple idea: businesses shouldn't have to coordinate multiple disconnected teams just to build and communicate a digital product."
               </p>
               <p className={styles.founderParagraph}>
-                Technology, design and storytelling work better when they work together. That's why GPRS Tech brings engineering and creative execution under one studio. Every project is built on craftsmanship, clean architecture, and transparent communication.
+                Technology, design and storytelling work better when they work together. That's why Veyomint brings engineering and creative execution under one studio. Every project is built on craftsmanship, clean architecture, and transparent communication.
               </p>
 
               <div className={styles.founderActions}>

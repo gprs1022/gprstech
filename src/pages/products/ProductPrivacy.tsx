@@ -29,7 +29,7 @@ export const ProductPrivacy: React.FC = () => {
     <div className={styles.page}>
       <SEO
         title={`Privacy Policy — ${product.name}`}
-        description={`Privacy policy for ${product.name} by GPRS Tech. Effective ${effectiveDate}.`}
+        description={`Privacy policy for ${product.name} by Veyomint. Effective ${effectiveDate}.`}
       />
 
       <div className="container">
@@ -99,7 +99,7 @@ export const ProductPrivacy: React.FC = () => {
             <section className={styles.section}>
               <h2 className={styles.sectionTitle}>1. Introduction</h2>
               <p>
-                This Privacy Policy describes how GPRS Tech ("we", "our", or "us") handles information
+                This Privacy Policy describes how Veyomint ("we", "our", or "us") handles information
                 in connection with <strong>{product.name}</strong> (the "App"). We are committed to
                 protecting your privacy and being transparent about our data practices.
               </p>
