@@ -456,4 +456,100 @@ export const PRODUCTS: Product[] = [
     publishedAt: '2026-11-04',
     isPublished: true,
   },
+
+  // ══════════════════════════════════════════════════════════════════════════
+  // 5. ZINGQR: QR SCANNER & UPI MAKER ✅ (Live / Compliant)
+  // ══════════════════════════════════════════════════════════════════════════
+  {
+    id: 'zingqr',
+    name: 'ZingQR: QR Scanner & UPI Maker',
+    packageName: 'com.gprstech.zingqr',
+    tagline: 'Scan Fast. Make UPI & Vibe QRs.',
+    shortDescription:
+      'Fast, 100% on-device QR & barcode scanner and custom QR generator. Create UPI payment standees, Wi-Fi, social, and vibe QRs in English & Hindi.',
+    description:
+      'ZingQR is a fast, privacy-first QR code and barcode scanner, creator, and UPI payment QR maker developed by Veyomint. Scan any QR code or barcode instantly using your camera with 1x/2x zoom, flash, batch scanning, or directly from saved gallery photos. Create custom QR codes for UPI shop counters and "Pay My Chai" standees, Wi-Fi networks, WhatsApp, Instagram, YouTube, Spotify, X, and links — with full support for English and हिंदी (Hindi) and System/Light/Dark themes, all running locally on your device.',
+    category: 'utility',
+    status: 'live',
+    platforms: ['android'],
+    icon: '/products/zingqr/icon.jpg',
+    screenshots: [
+      '/products/zingqr/screenshot-4.jpg',
+      '/products/zingqr/screenshot-1.jpg',
+      '/products/zingqr/screenshot-3.jpg',
+      '/products/zingqr/screenshot-2.jpg',
+    ],
+    featureGraphic: '/products/zingqr/feature-graphic.jpg',
+    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.gprstech.zingqr',
+    version: '1.0.0',
+    lastUpdated: '2026-12-20',
+    features: [
+      '📷 Fast Camera & Photo Scanner — Scan QR codes and barcodes in real time with 1x/2x zoom, flash toggle, batch mode, or directly from saved gallery photos',
+      '💳 UPI Payment & Shop Standee QRs — Generate ready-to-print UPI payment QR codes and "Pay My Chai" or shop counter standees in seconds',
+      '✨ Vibe & Social QR Templates — Create styled QR codes for Insta Bio Cards, WhatsApp, YouTube, Instagram, Viber, X (Twitter), Spotify, Wi-Fi, and web links',
+      '🌐 Bilingual English & हिंदी Support — Switch seamlessly between English and Hindi directly inside Settings',
+      '🎨 System, Light & Dark Themes — Customize how ZingQR looks on your device with optional scan beep sound and haptic vibration',
+      '🔒 100% On-Device Privacy — Scan history and generated QR codes stay locally on your phone with zero account sign-up or cloud uploads',
+    ],
+    privacyPolicy: {
+      effectiveDate: '2026-12-20',
+      dataCollected: [], // 100% On-Device - Zero personal data collection
+      thirdParties: [
+        {
+          name: 'Google Mobile Ads (AdMob)',
+          purpose: 'Banner and interstitial advertisement delivery to keep ZingQR free for all users',
+          privacyUrl: 'https://policies.google.com/technologies/ads',
+        },
+        {
+          name: 'Google ML Kit',
+          purpose: 'On-device barcode and QR code recognition running 100% locally without uploading camera frames',
+          privacyUrl: 'https://policies.google.com/privacy',
+        },
+      ],
+      retentionPolicy:
+        'All scanned QR/barcode history, saved templates, and generated QR codes are stored strictly in local device storage. ZingQR does not transmit, copy, or upload your scans, UPI IDs, or generated QR codes to any external server.',
+      deletionInstructions:
+        'You can clear individual items or your scan history directly inside ZingQR. To remove all local data and preferences completely, go to Android Settings > Apps > ZingQR > Storage > Clear Storage / Clear Data.',
+      contactEmail: 'contact@gprstech.com',
+      lastReviewed: '2026-12-20',
+      coppaCompliant: false,
+      gdprCompliant: true,
+    },
+    faq: [
+      {
+        question: 'Are my scanned QR codes, barcodes, or UPI details uploaded to any server?',
+        answer:
+          'No! ZingQR processes all camera scanning, gallery image decoding, and QR code generation 100% on your device. Your scan history, Wi-Fi passwords, and UPI IDs never leave your phone.',
+      },
+      {
+        question: 'Can I scan a QR code from a saved screenshot or photo?',
+        answer:
+          'Yes. Tap the gallery/photo icon on the Scan screen to open any saved image from your device and decode QR codes or barcodes instantly.',
+      },
+      {
+        question: 'How do UPI Payment QRs and Shop Standees work?',
+        answer:
+          'Choose a UPI template such as "Pay My Chai" or "Shop Standee" in the Create tab, enter your UPI ID and display name, and ZingQR generates a standard UPI QR code ready to display on screen or print for your counter.',
+      },
+      {
+        question: 'Why does ZingQR request Camera and Storage/Media permissions?',
+        answer:
+          'Camera permission is used strictly to scan live QR codes and barcodes. Storage/Media permission is only used when you choose to scan from a saved photo or save a generated QR image to your device.',
+      },
+      {
+        question: 'Does ZingQR support Hindi and Dark Mode?',
+        answer:
+          'Yes! Open the Settings tab to switch between English and हिंदी (Hindi), choose System, Light, or Dark theme, and toggle scan beep sound or haptic vibration.',
+      },
+      {
+        question: 'How can I reach support for ZingQR?',
+        answer:
+          'You can contact the Veyomint support team anytime at contact@gprstech.com or gprspradeep@gmail.com for questions or assistance.',
+      },
+    ],
+    supportEmail: 'contact@gprstech.com',
+    relatedProducts: ['kagazgo', 'balloon-kingdom', 'block-puzzle'],
+    publishedAt: '2026-12-20',
+    isPublished: true,
+  },
 ];
